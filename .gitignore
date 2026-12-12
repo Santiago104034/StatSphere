@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/raw/
+.idea/
+.vscode/
+.DS_Store
+data/replay_logs/
+.statsphere_session.json
